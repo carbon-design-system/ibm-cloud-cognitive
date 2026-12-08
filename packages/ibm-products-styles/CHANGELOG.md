@@ -1,4 +1,4 @@
-## `@carbon/ibm-products-styles@2.100.0-rc.0`
+## `@carbon/ibm-products-styles@2.100.0`
 ### Bug fixes :bug:
 - fix(styles): prevent Cascade animation keyframe conflicts (#10025)
 
