@@ -1,4 +1,4 @@
-## `@carbon/ibm-products@2.104.0-rc.0`
+## `@carbon/ibm-products@2.104.0`
 ### Features :rocket:
 - feat(TagSet): deprecate TagSet in favour of TagOverflow (#9998)
 
