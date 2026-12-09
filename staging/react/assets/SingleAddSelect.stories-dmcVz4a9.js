@@ -1,0 +1,35 @@
+var d=Object.defineProperty;var i=(t,a)=>d(t,"name",{value:a,configurable:!0});import{R as e,aj as u,r as h,L as g}from"./iframe-nQ7LIX8-.js";import{A as f}from"./index-DwS7pde6.js";import{S as n}from"./SingleAddSelect-B6taaEuZ.js";import"./preload-helper-Cc2_yIPf.js";import"./bucket-11-Balv5S9V.js";import"./bucket-21-C6QKV_5e.js";import"./devtools-COVmGkTg.js";import"./props-helper-yNeXm3v_.js";import"./AddSelect-yo5DHFBQ.js";import"./Tag-B-aCUTpK.js";import"./Text-BkUtfQvA.js";import"./DefinitionTooltip-_EjgHrSa.js";import"./index-C0qaiPE7.js";import"./index-DCGnwdpv.js";import"./bucket-20-DqnJazTN.js";import"./AccordionItem-eq1ALSH6.js";import"./NoDataEmptyState-EIDt9qNC.js";import"./EmptyState-BmkRO0pj.js";import"./EmptyStateV2.deprecated-r9rH8PLz.js";import"./Link-BZ61Cmzt.js";import"./index-CBRRrD0E.js";import"./NoDataIllustration-BqQd401H.js";import"./useId-scag_-XL.js";import"./uuidv4-Fbcg8Vng.js";import"./BreadcrumbItem-BagZN2el.js";import"./index-Bl4Ej7md.js";import"./bucket-14-DZT2zw3R.js";import"./index-DQkbsfso.js";import"./LayerContext-GcSHHzWD.js";import"./clamp-ekNJC_Xv.js";import"./Dropdown-_x0F562F.js";import"./defaultItemToString-DDHghiWu.js";import"./downshift.esm-ZEVy7PK5.js";import"./FormContext-DSzmPTx3.js";import"./inheritsLoose-CdLKJotq.js";import"./mergeRefs-BH0-8uDG.js";import"./useNormalizedInputProps-BZANx6sx.js";import"./useNoInteractiveChildrenForLabel-BPZ8RlAN.js";import"./MultiSelect-CtWimIAt.js";import"./Checkbox-CzpdjPlk.js";import"./hasHelperText-CcJ_VphT.js";import"./UserProfileImage-k8qhakHC.js";import"./TooltipTrigger-CUjItL6n.js";import"./bucket-8-C5vWEa3m.js";import"./bucket-15-CXdMuX0X.js";import"./Search-CWKAzAm9.js";import"./bucket-17-BllJ5u8B.js";import"./MenuItem-4TlDY1Kz.js";import"./useAttachedMenu-CaZB8pPl.js";import"./environment-DRRHKtsv.js";import"./useControllableState-V9mbUyAP.js";import"./bucket-2-VTXxkGsL.js";import"./index-Cuy5JzYF.js";import"./wrapFocus-Db92jthA.js";import"./useOutsideClick-Do6Vw_Cj.js";import"./bucket-1-Buat3XY0.js";import"./bucket-7-Br6s9aIP.js";import"./ButtonSet-DrG0pm-d.js";import"./DismissibleTag-C0WTodud.js";import"./NotFoundEmptyState-COCLCrT4.js";import"./NotFoundIllustration-jzMPlHji.js";import"./Tearsheet-C0yfawFD.js";import"./TearsheetShell-TgzTqJtL.js";import"./useResizeObserver-BCyETzCH.js";import"./useIsomorphicEffect-DVIFedV_.js";import"./getNodeTextContent-CjFansOq.js";import"./ComposedModal-BbkndDcL.js";import"./isTopmostVisibleModal-DhTukNKH.js";import"./InlineLoading-CCvbtFcx.js";import"./Wrap-BCqaESkd.js";import"./usePortalTarget-BFC_5oFv.js";import"./index-MGKnbw3A.js";import"./useFocus-BDnBJ24E.js";import"./usePresence-BPWOuvBu.js";import"./usePreviousValue-Bcagg_wM.js";import"./ActionSet-CmcHOFJX.js";import"./TearsheetNarrow-e6vtzhQz.js";const l=i(()=>e.createElement(u,{deprecationNotice:"This component is deprecated and will be removed in the next major version. Please migrate to the [SingleAddSelect](https://carbon-for-ibm-products.netlify.app/?path=/docs/patterns-add-and-select-singleaddselect--overview) pattern.",altGuidelinesHref:"https://pages.github.ibm.com/carbon/ibm-products/patterns/add-and-select/usage",blocks:[{title:"Structuring items",description:`The \`items\` object has a lot of customization potential and can greatly effect
+the way the component is displayed and how you interact with it..
+
+Let's walk through an example.`,source:{code:`items: {
+  entries: [ // the actual list of items / entries
+    {
+      id: '1', // required unique id for the entry
+      value: '1', // required value of the entry
+      title: 'item 1', // required title to display
+      subtitle: 'item 1 subtitle', // subtitle to display
+      children: { // designates if entry has children. if the children prop is found a hierarchy list will be used
+        entries: [
+          {
+            id: '1-1',
+            value: 'file1.pdf',
+            title: 'file1.pdf',
+          },
+        ],
+      },
+    },
+  ],
+}`}}]}),"DocsPage");l.__docgenInfo={description:"",methods:[],displayName:"DocsPage"};const Ie={title:"Deprecated/Prebuilt patterns/Add and select/SingleAddSelect",component:n,tags:["autodocs"],parameters:{docs:{page:l}},decorators:[t=>e.createElement("div",null,e.createElement(f,{type:"deprecation-notice",text:e.createElement("div",null,"This component is deprecated and will be removed in the next major version. Please migrate to ",e.createElement("a",{href:"/?path=/docs/patterns-add-and-select-singleaddselect--overview"},"SingleAddSelect")," ","example pattern.")},t()))],argTypes:{items:{control:{type:"select",labels:{0:"no items",1:"three items",2:"with hierarchy"}},options:[0,1,2],mapping:{0:{entries:[]},1:{entries:[{id:"1",title:"Kansas",value:"kansas"},{id:"2",title:"Texas",value:"texas"},{id:"3",title:"Florida",value:"florida"}]},2:{entries:[{id:"1",title:"Kansas",value:"kansas"},{id:"2",title:"Texas",value:"texas"},{id:"3",title:"Florida",value:"florida"},{id:"4",title:"California",value:"california",children:{entries:[{id:"5",title:"Los Angeles",value:"la",children:{entries:[{id:"6",title:"Beverly Hills",value:"bh"},{id:"7",title:"Malibu",value:"malibu",children:{entries:[{id:"8",title:"Malibu Rd",value:"malibu-rd"}]}}]}}]}}]}}}}},p={className:"placeholder-class",description:"select a category lorem ipsum",globalSearchLabel:"global search label",globalSearchPlaceholder:"Find categories",illustrationTheme:"light",itemsLabel:"Categories",navIconDescription:"View children",noResultsTitle:"No results",noResultsDescription:"Try again",noTearsheet:!1,onCloseButtonText:"Cancel",onSubmit:i(t=>console.log(t),"onSubmit"),onSubmitButtonText:"Select",searchResultsTitle:"Search results",title:"Select category"},m=i((t,a)=>{const[c,s]=h.useState(a?.viewMode!=="docs");return e.createElement(e.Fragment,null,e.createElement(n,{...t,open:c,onClose:i(()=>s(!1),"onClose")}),t?.noTearsheet===!1&&e.createElement(g,{onClick:i(()=>s(!0),"onClick")},"Launch AddSelect"))},"Template"),r=m.bind({});r.args={items:1,...p};const o=m.bind({});o.args={items:2,...p};r.parameters={...r.parameters,docs:{...r.parameters?.docs,source:{originalSource:`(args, context) => {
+  const [open, setOpen] = useState(context?.viewMode !== 'docs');
+  return <>
+      <SingleAddSelect {...args} open={open} onClose={() => setOpen(false)} />
+      {args?.noTearsheet === false && <Button onClick={() => setOpen(true)}>Launch AddSelect</Button>}
+    </>;
+}`,...r.parameters?.docs?.source}}};o.parameters={...o.parameters,docs:{...o.parameters?.docs,source:{originalSource:`(args, context) => {
+  const [open, setOpen] = useState(context?.viewMode !== 'docs');
+  return <>
+      <SingleAddSelect {...args} open={open} onClose={() => setOpen(false)} />
+      {args?.noTearsheet === false && <Button onClick={() => setOpen(true)}>Launch AddSelect</Button>}
+    </>;
+}`,...o.parameters?.docs?.source}}};const Ke=["Default","WithHierarchy"];export{r as Default,o as WithHierarchy,Ke as __namedExportsOrder,Ie as default};
+//# sourceMappingURL=SingleAddSelect.stories-dmcVz4a9.js.map

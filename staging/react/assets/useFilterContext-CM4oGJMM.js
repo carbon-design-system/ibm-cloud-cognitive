@@ -1,0 +1,2 @@
+var o=Object.defineProperty;var e=(t,r)=>o(t,"name",{value:r,configurable:!0});import{F as s}from"./useDatagrid-mabFO0AZ.js";import{r as n}from"./iframe-nQ7LIX8-.js";const a=e(()=>{const t=n.useContext(s);if(Object.entries(t).length===0)throw new Error("useFilterContext was used outside of its Provider");return t},"useFilterContext");export{a as u};
+//# sourceMappingURL=useFilterContext-CM4oGJMM.js.map
